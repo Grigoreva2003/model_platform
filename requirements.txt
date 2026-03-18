@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+transformers
+torch
+onnx
+onnxscript
+onnxruntime
+numpy
+httpx
+psutil
+pydantic
